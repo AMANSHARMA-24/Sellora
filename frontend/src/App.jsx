@@ -27,7 +27,7 @@ import CheckoutPage from "./pages/checkoutpage";
 import AdminOrdersData from "./pages/Admin/adminordersdata";
 
 
-export const serverUrl = "http://localhost:8000"
+export const serverUrl = "https://sellora-nhf5.onrender.com"
 
 const App = function () {
   const {userData}= useSelector(state=>state.user)
