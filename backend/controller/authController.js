@@ -62,8 +62,8 @@ export const login = async (req, res) => {
     // access token ko cookie me set kar rahe hain
     res.cookie("accessToken", accesstoken, {
       httpOnly: true,
-      secure: false,
-      sameSite: "lax",
+      secure: true,
+      sameSite: "none",
       maxAge:  7 * 24 * 60 * 60 * 1000,
     });
 
@@ -85,7 +85,7 @@ export const logout = async (req, res) => {
     res.clearCookie("accessToken", {
       httpOnly: true,
       secure: true, // production me true
-      sameSite: "strict",
+      sameSite: "none",
     });
 
     return res.status(200).json({
